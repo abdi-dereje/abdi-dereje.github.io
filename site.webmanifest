@@ -1,0 +1,26 @@
+{
+  "name": "Abdi Dereje, MD, MPH",
+  "short_name": "Abdi Dereje",
+  "icons": [
+    {
+      "src": "media/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "media/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "media/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "theme_color": "#18276c",
+  "background_color": "#18276c",
+  "display": "browser",
+  "start_url": "./"
+}
